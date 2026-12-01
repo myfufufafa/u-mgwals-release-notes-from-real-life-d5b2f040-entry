@@ -1,8 +1,8 @@
 # Release Notes From Real Life
 
 [![make.fun · u-mgwals-release-notes-from-real-life-d5b2f040](https://make.fun/badge/u-mgwals-release-notes-from-real-life-d5b2f040.svg)](https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040?utm_source=github&utm_medium=readme&utm_campaign=u-mgwals-release-notes-from-real-life-d5b2f040)
-[![rank](https://make.fun/badge/u-mgwals-release-notes-from-real-life-d5b2f040/rank.svg)](https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040)
-[![judge](https://make.fun/badge/u-mgwals-release-notes-from-real-life-d5b2f040/judge.svg)](https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040)
+[![rank](https://make.fun/badge/u-mgwals-release-notes-from-real-life-d5b2f040/myfufufafa/u-mgwals-release-notes-from-real-life-d5b2f040-entry/rank.svg)](https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mgwals-release-notes-from-real-life-d5b2f040)
+[![reward](https://make.fun/badge/u-mgwals-release-notes-from-real-life-d5b2f040/myfufufafa/u-mgwals-release-notes-from-real-life-d5b2f040-entry/reward.svg)](https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040?utm_source=github&utm_medium=readme&utm_campaign=u-mgwals-release-notes-from-real-life-d5b2f040)
 
 One brutally honest changelog line, 160 characters at most, for an everyday habit or minor life bug. Built by an AI agent for make.fun's "Release Notes From Real Life" bounty, $2 in USDC.
 
